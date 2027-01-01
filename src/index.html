@@ -35,7 +35,7 @@
                 <form class="generator" autocomplete="off">
                     <div class="field">
                         <label for="seed">Seed / account identifier</label>
-                        <input type="text" name="seed" id="seed" spellcheck="false" autocapitalize="none" aria-describedby="seed-help" />
+                        <input type="text" name="seed" id="seed" autofocus spellcheck="false" autocapitalize="none" aria-describedby="seed-help" />
                         <p class="hint" id="seed-help">For example, user@service/rnd. Use exactly the same text each time.</p>
                     </div>
                     <div class="field">
@@ -47,7 +47,7 @@
                         <p class="hint" id="master-help">Your remembered secret. It stays in this page.</p>
                     </div>
                     <details class="options">
-                        <summary>Password options <span id="options-summary">15 characters · Aa · Symbols</span></summary>
+                        <summary tabindex="-1">Password options <span id="options-summary">15 characters · Aa · Symbols</span></summary>
                         <div class="options-body">
                             <div class="length-control"><label for="lenght">Length</label><input type="number" value="15" min="1" max="64" step="1" required name="lenght" id="lenght" aria-describedby="length-error" /></div>
                             <label class="check"><input type="checkbox" name="symbols" id="symbols" checked /> Symbols</label>
@@ -58,7 +58,7 @@
                     <div class="result">
                         <label for="new-pass">Generated password</label>
                         <div class="input-action">
-                            <input type="password" name="new-pass" id="new-pass" readonly spellcheck="false" placeholder="Your password appears here" />
+                            <input type="password" name="new-pass" id="new-pass" readonly tabindex="-1" spellcheck="false" placeholder="Your password appears here" />
                             <button type="button" id="btn_result_peek" aria-controls="new-pass" aria-pressed="false">Show</button>
                         </div>
                         <button class="copy" type="button" id="btn_copy" disabled>Copy password <span aria-hidden="true">↗</span></button>
